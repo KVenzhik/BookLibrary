@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CourseWorkLibrary")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c2eac2d70d38e5c4c5208347db70a14cb9c61eff")]
 [assembly: System.Reflection.AssemblyProductAttribute("CourseWorkLibrary")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CourseWorkLibrary")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
