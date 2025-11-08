@@ -1,0 +1,60 @@
+# Build results
+/bin/
+/obj/
+/out/
+/Debug/
+/Release/
+/x64/
+/x86/
+/[Aa][Rr][Mm]/
+/[Aa][Rr][Mm]64/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.userprefs
+*.VC.db
+*.VC.opendb
+
+# Rider / JetBrains IDE
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tlog
+*.tmp
+*.cache
+*.temp
+
+# Auto-generated files
+*.bak
+*.pidb
+*.svclog
+*.pdb
+*.dbmdl
+*.dbproj.schemaview
+*.dbproj.user
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+/**/packages/*
+!packages/build/
+.nuget/
+project.lock.json
+
+# Configuration files
+appsettings.Development.json
+secrets.json
+launchSettings.json
+
+# Test results
+TestResult*/
+*.cove*

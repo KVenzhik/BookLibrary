@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\kiril\\OneDrive\\Рабочий стол\\CourseWorks\\CourseWorkLibrary\\CourseWorkLibrary\\CourseWorkLibrary.csproj": {}
+    "D:\\Work\\University\\TZI_Labs\\BookLibrary\\CourseWorkLibrary\\CourseWorkLibrary.csproj": {}
   },
   "projects": {
-    "C:\\Users\\kiril\\OneDrive\\Рабочий стол\\CourseWorks\\CourseWorkLibrary\\CourseWorkLibrary\\CourseWorkLibrary.csproj": {
+    "D:\\Work\\University\\TZI_Labs\\BookLibrary\\CourseWorkLibrary\\CourseWorkLibrary.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kiril\\OneDrive\\Рабочий стол\\CourseWorks\\CourseWorkLibrary\\CourseWorkLibrary\\CourseWorkLibrary.csproj",
+        "projectUniqueName": "D:\\Work\\University\\TZI_Labs\\BookLibrary\\CourseWorkLibrary\\CourseWorkLibrary.csproj",
         "projectName": "CourseWorkLibrary",
-        "projectPath": "C:\\Users\\kiril\\OneDrive\\Рабочий стол\\CourseWorks\\CourseWorkLibrary\\CourseWorkLibrary\\CourseWorkLibrary.csproj",
-        "packagesPath": "C:\\Users\\kiril\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kiril\\OneDrive\\Рабочий стол\\CourseWorks\\CourseWorkLibrary\\CourseWorkLibrary\\obj\\",
+        "projectPath": "D:\\Work\\University\\TZI_Labs\\BookLibrary\\CourseWorkLibrary\\CourseWorkLibrary.csproj",
+        "packagesPath": "C:\\Users\\Kirill\\.nuget\\packages\\",
+        "outputPath": "D:\\Work\\University\\TZI_Labs\\BookLibrary\\CourseWorkLibrary\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\kiril\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Kirill\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -39,7 +39,13 @@
           "warnAsError": [
             "NU1605"
           ]
-        }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net6.0": {
@@ -74,7 +80,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.401\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\RuntimeIdentifierGraph.json"
         }
       }
     }

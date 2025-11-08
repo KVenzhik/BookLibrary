@@ -23,6 +23,8 @@ namespace Program
 
             var controller = new MenuFunctions(db);
             controller.Introduction();
+
+            // TODO: Change architecure, delete db from project and store data out of the project.
         }
     }
 }
